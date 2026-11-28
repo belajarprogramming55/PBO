@@ -252,6 +252,3 @@ Constructor ini dijalankan dari `mainnn` melalui baris berikut:
 ```java
 DataAbsensi Absen = new DataAbsensi();
 ```
-
----
->>>>>>> 0d11062bb06a3e8f1ba58106c6acfadca278d3eb
