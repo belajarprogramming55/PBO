@@ -1,4 +1,4 @@
-package Pertemuan5;
+package Pertemuan6;
 import java.util.Scanner;
 import java.util.ArrayList;
 
