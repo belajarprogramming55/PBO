@@ -123,8 +123,3 @@ DataAbsensi Absen = new DataAbsensi();
 ```
 
 ---
-
-## Kesimpulan
-
-- **Enkapsulasi** menjaga data mahasiswa dengan atribut `private`, lalu menyediakan akses lewat getter dan setter.
-- **Constructor** memastikan object langsung memiliki data awal saat dibuat.
