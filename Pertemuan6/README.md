@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# Pertemuan 6: Enkapsulasi dan Constructor
+Pertemuan 6: Enkapsulasi dan Constructor
 
 Pada Pertemuan 6, program Data Absensi Mahasiswa ditambahkan dua konsep OOP, yaitu **enkapsulasi** dan **constructor**.
 
