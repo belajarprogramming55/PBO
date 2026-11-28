@@ -32,12 +32,14 @@ public class DataAbsensi {
     }
 
     public void SABSEN() {
+        System.out.println("=== STATUS ABSENSI MAHASISWA ===");
         for (mahasiswa m : DABSEN) {
             System.out.println(m.getNama() + " - " + m.getAbsen());
         }
     }
 
     public void DNILAI() {
+        System.out.println("=== DAFTAR NILAI MAHASISWA ===");
         for (mahasiswa m : DABSEN) {
             System.out.println(m.getNama() + " - " + m.getNilai());
         }
@@ -46,7 +48,7 @@ public class DataAbsensi {
     public void AturNilai() {
         DNILAI();
         System.out.println();
-        System.out.println("=== Menu Menghapus Nilai Mahasiswa ===");
+        System.out.println("=== Menu Mengubah NILAI Mahasiswa ===");
         System.out.print("Pilih Nomor Mahasiswa: ");
         int no = input.nextInt();
 
