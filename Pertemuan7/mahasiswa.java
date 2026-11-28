@@ -1,4 +1,4 @@
-package Pertemuan6;
+package Pertemuan7;
 
 public class mahasiswa {
     private String nama, absen;

@@ -1,4 +1,4 @@
-package Pertemuan6;
+package Pertemuan7;
 import java.util.Scanner;
 
 public class mainnn {
